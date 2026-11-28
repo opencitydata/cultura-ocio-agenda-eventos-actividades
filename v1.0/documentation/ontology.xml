@@ -478,6 +478,15 @@ Esta ontología sufrirá cambios continuados hasta que se consiga un acuerdo suf
     <rdf:Description>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HTML</rdfs:label>
     </rdf:Description>
+    <!-- Deprecación: sustituida por EDINT (https://edint.es) (2026-11-28) -->
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/cultura-ocio/agenda">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/agenda"/>
+        <rdfs:comment xml:lang="es">ONTOLOGÍA DEPRECADA desde noviembre de 2026; ya no se mantiene. Ha sido sustituida por la Ontología EDINT de Agenda (https://edint.es/def/agenda), desarrollada en el Espacio de Datos de Territorios Inteligentes (EDINT). Las URIs de esta ontología se mantienen por compatibilidad, pero se recomienda usar la nueva ontología en nuevas publicaciones y migrar los datos existentes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">DEPRECATED ONTOLOGY since November 2026; no longer maintained. It has been superseded by the EDINT Agenda ontology (https://edint.es/def/agenda), developed in the EDINT data space. The IRIs of this ontology are kept for backwards compatibility, but the new ontology should be used for new data.</rdfs:comment>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-28</dcterms:modified>
+    </rdf:Description>
+
 </rdf:RDF>
 
 
