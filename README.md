@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Esta ontología está DEPRECADA** desde noviembre de 2026 y ya no se mantiene (tanto la versión 1.0 como la candidata v1.1-rc de este repositorio).
+> Ha sido sustituida por la **[Ontología EDINT de Agenda](https://edint.es/def/agenda)** ([repositorio](https://github.com/EDINT-Ontologia/edint-ontologia-agenda)), desarrollada en el Espacio de Datos de Territorios Inteligentes (EDINT) promovido por la FEMP y basada en schema.org.
+> Las URIs `http://vocab.linkeddata.es/datosabiertos/def/cultura-ocio/agenda#` se mantienen por compatibilidad, pero se recomienda usar la nueva ontología en nuevas publicaciones y migrar los datos existentes.
+>
+> **This ontology is DEPRECATED** and no longer maintained. It has been superseded by the [EDINT Agenda ontology](https://edint.es/def/agenda).
+
 # cultura-ocio-agenda-eventos-actividades
 Este repositorio contiene el material relacionado con el vocabulario sobre  la descripción de eventos pertenecientes a la agenda cultural de una ciudad, que se identifica (y publica) en la siguiente URI:
 
